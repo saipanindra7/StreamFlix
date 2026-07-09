@@ -1,0 +1,230 @@
+.movie-section{
+
+    padding:60px;
+
+}
+
+.section-header{
+
+    margin-bottom:25px;
+
+}
+
+.movie-row{
+
+    display:flex;
+
+    gap:20px;
+
+    overflow:hidden;
+
+    scroll-behavior:smooth;
+
+}
+
+.movie-card{
+
+    width:260px;
+
+    min-width:260px;
+
+    background:var(--card);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:
+        transform .35s,
+        box-shadow .35s;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.25);
+
+}
+
+.movie-card:hover{
+
+    transform:
+        translateY(-12px)
+        scale(1.03);
+
+    box-shadow:
+
+        0 25px 45px rgba(0,0,0,.55);
+
+}
+
+.poster{
+
+    position:relative;
+
+    height:360px;
+
+    overflow:hidden;
+
+    background:#222;
+
+}
+
+.poster img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.quality{
+
+    position:absolute;
+
+    top:12px;
+
+    right:12px;
+
+    background:var(--primary);
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+}
+
+.movie-info{
+
+    padding:18px;
+
+}
+
+.movie-info h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+.movie-info p{
+
+    color:var(--text-secondary);
+
+    font-size:15px;
+
+}
+
+.movie-card:hover .poster img{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================
+   MOVIE OVERLAY
+========================== */
+
+.poster-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.72);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    opacity:0;
+
+    transition:.35s;
+
+}
+
+.movie-card:hover .poster-overlay{
+
+    opacity:1;
+
+}
+
+.watch-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:999px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.watch-btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+.overlay-actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.overlay-actions button{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:black;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.overlay-actions button:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}

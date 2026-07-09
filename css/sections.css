@@ -1,0 +1,85 @@
+/* ===========================
+   MOVIE SECTIONS
+=========================== */
+
+.movie-section{
+
+    background: var(--bg);
+
+    padding:70px 60px;
+
+}
+
+.section-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.section-header h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.view-all{
+
+    color:var(--text-muted);
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.view-all:hover{
+
+    color:var(--primary);
+
+}
+
+.section-controls{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.section-controls button{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--secondary);
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.section-controls button:hover{
+
+    background:var(--primary);
+
+    transform:scale(1.08);
+
+}

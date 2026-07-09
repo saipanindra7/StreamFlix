@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --bg:#070707;
+
+    --surface:#111111;
+
+    --card:#1a1a1a;
+
+    --primary:#E50914;
+
+    --primary-hover:#F6121D;
+
+    --secondary:#242424;
+
+    --text:#ffffff;
+
+    --text-muted:#b8b8b8;
+
+    --border:#2e2e2e;
+
+    --radius:18px;
+
+    --shadow:
+        0 15px 40px rgba(0,0,0,.45);
+
+}

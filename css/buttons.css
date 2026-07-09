@@ -1,0 +1,45 @@
+.play-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:16px 34px;
+
+    border-radius:999px;
+
+    transition:var(--transition);
+
+}
+
+.play-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.info-btn{
+
+    background:transparent;
+
+    border:1px solid white;
+
+    color:white;
+
+    padding:16px 34px;
+
+    border-radius:999px;
+
+    transition:var(--transition);
+
+}
+
+.info-btn:hover{
+
+    background:white;
+
+    color:black;
+
+}
